@@ -1,0 +1,35 @@
+{
+  "_note": "cccc project config — https://github.com/devdashco/claudectl. banner shows the repo name above the tabs (banner.name/color/subtitle; banner.enabled=false hides it). issue_template forces the shape of new issues (n): pick a type, a 'type: summary' title, a priority, and a body of the listed sections — required ones can't be blank. issue_template.enabled=false → free-form AI drafter. mcp lists the devdash-marketplace MCP servers THIS REPO'S FIXERS may reach (refs like 'hyperdx:hyperdx' — never a server config, this file is committed); cccc asks once, Actions → MCP tools re-opens it. env tunes the Project tab's dotenv hunt — env.depth (levels below the root, 1 covers web/.env.local), env.paths (extra files/dirs like 'deploy/prod.env'), env.prefixes (this repo's own process-env family, e.g. 'BOFRID_'); leave it off for the defaults.",
+  "banner": {
+    "enabled": true,
+    "name": "mejl",
+    "color": "#38bdf8",
+    "subtitle": ""
+  },
+  "issue_template": {
+    "enabled": true,
+    "title_rule": "type: summary",
+    "types": [
+      "bug",
+      "feat",
+      "chore",
+      "docs"
+    ],
+    "sections": [
+      "Problem",
+      "Expected",
+      "Repro / Context",
+      "Acceptance criteria"
+    ],
+    "required": [
+      "Problem",
+      "Acceptance criteria"
+    ]
+  },
+  "forge": "gitlab",
+  "mcp": {
+    "enabled": true,
+    "servers": [],
+    "configured": false
+  }
+}

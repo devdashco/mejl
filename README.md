@@ -1,5 +1,10 @@
 # MailMCP
 
+> **This repo holds no code.** It is the public install/README page for mejl.to.
+> All source — API, console, MCP servers, SDKs, iOS/macOS/Android apps — lives in the
+> single monorepo `pronnmark/mailmcp`. The standalone marketing site that used to live
+> here was superseded by `apps/console` serving the apex domain and stripped in April 2026.
+
 **Email inboxes for AI agents. MCP-native. Self-hosted.**
 
 Give every agent its own `*@mejl.to` address. Send, receive, thread, reply — all via the Model Context Protocol.
